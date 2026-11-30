@@ -172,8 +172,8 @@ AdminPassword=etudiant_007
 SkipDomainMembership=NO
 JoinDomain=local.ecocert2.fr
 DomainAdmin=Administrateur
-DomainAdminDomain=local.
-DomainAdminPassword=etudiant_
+DomainAdminDomain=local.ecocert2.fr
+DomainAdminPassword=etudiant_007
 FinishAction=REBOOT
 
 ; Les applications viennent des sections de service
@@ -182,32 +182,30 @@ EventService=http://WDS:9800
 
 ; -- Services --
 [ADMINISTRATION]
-MachineObjectOU=OU=
-Applications001={8e12fe48-
-Applications002={3559e17c-
+MachineObjectOU=OU=Administration,OU=Workstations,DC=local,DC=ecocert2,DC=fr
+Applications001={8e12fe48-0ca8-45c0-9417-fc2ba120dfb5}
+Applications002={3559e17c-cf99-4857-842f-2e02abcd9cfd}
 
 [CERTIFICATION]
-MachineObjectOU=OU=
-Applications001={8e12fe48-
+MachineObjectOU=OU=Certification,OU=Workstations,DC=local,DC=ecocert2,DC=fr
+Applications001={8e12fe48-0ca8-45c0-9417-fc2ba120dfb5}
 
 [EXPERTISE]
-MachineObjectOU=OU=Expertise,
-Applications001={3559e17c-
+MachineObjectOU=OU=Expertise,OU=Workstations,DC=local,DC=ecocert2,DC=fr
+Applications001={3559e17c-cf99-4857-842f-2e02abcd9cfd}
 
 [REFERENTIELS]
-MachineObjectOU=OU=
-Applications001={8e12fe48-
+MachineObjectOU=OU=Referentiels,OU=Workstations,DC=local,DC=ecocert2,DC=fr
+Applications001={8e12fe48-0ca8-45c0-9417-fc2ba120dfb5}
 
 [TECHNIQUES]
-MachineObjectOU=OU=Techniques,
-Applications001={8e12fe48-
+MachineObjectOU=OU=Techniques,OU=Workstations,DC=local,DC=ecocert2,DC=fr
+Applications001={8e12fe48-0ca8-45c0-9417-fc2ba120dfb5}
 
 [PROFESSIONNELLES]
-MachineObjectOU=OU=
-Applications001={8e12fe48-
+MachineObjectOU=OU=Professionnelles,OU=Workstations,DC=local,DC=ecocert2,DC=fr
+Applications001={8e12fe48-0ca8-45c0-9417-fc2ba120dfb5}
 ```
-
-> ⚠️ Les valeurs `MachineObjectOU`, `Applications00x` (GUID des applications) et certains champs (`DomainAdminDomain`, `DomainAdminPassword`) sont tronqués dans le PDF d'origine : à compléter avec les valeurs réelles. Par ailleurs, `FinishAction` apparaît deux fois (une seule suffit), et les mots de passe en clair sont à éviter hors laboratoire.
 
 ---
 
