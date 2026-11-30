@@ -32,9 +32,18 @@ Dans l'**Assistant Ajout de rôles et de fonctionnalités** :
 
 ### Configuration du service WDS
 
+- Allez sur WDS (Services de déploiement Windows)
 - Dossier d'installation à distance : `C:\RemoteInstall`
 - Réponse PXE : **répondre à tous les ordinateurs clients (connus et inconnus)**
 - Décocher : **Ajouter des images au serveur maintenant**
+
+### Image de démarrage (à effectuer après l'update du deployment share)
+
+- Allez sur WDS (Services de déploiement Windows)
+- Sur votre serveur.
+- Image de démarrage
+- Clique droit (Ajouter une image de démarrage)
+- Dans F:/DeploymentShare/boot le fichier .wim x64 de préférence.
 
 ---
 
@@ -62,7 +71,6 @@ La version la plus récente de MDT n'est plus téléchargeable sur le site offic
 
 - Version : `6.3.8456.1000`
 - Installation complète (Documents + Tools and templates) dans `C:\Program Files\Microsoft Deployment Toolkit\`
-- Penser à appliquer le correctif **MDT_KB4564442**.
 
 ### Création du Deployment Share
 
@@ -78,6 +86,8 @@ Dans mon cas, le chemin pointe vers mon TrueNAS :
 
 Page **Options** : toutes les cases sont décochées (sauvegarde, clé de produit, mot de passe administrateur local, capture d'image, BitLocker). Ces réglages sont modifiables plus tard via les règles du Deployment Share.
 
+> Clique droit sur le deployment share propriétés, mettre x64 seulement dans general et x64 dans Windows PE avant d'appliquer de préférence pour ne pas créer d'erreur.
+
 ---
 
 ## 4. Importer l'OS, les applications et configurer les règles
@@ -89,6 +99,8 @@ Dans le Deployment Workbench :
 1. **MDT Deployment Share** → **Operating Systems** → **New folder** : nom `Windows iso`.
 2. **Import Operating System** : télécharger l'ISO de Windows 10, **décompresser** son contenu dans un dossier, puis sélectionner ce dossier dans l'assistant d'import.
 3. Clic droit sur **MDT Deployment Share** → **Update Deployment Share** → **Completely regenerate the boot images**.
+4. Appliquer le correctif (déplacer les dossiers x86 et x64 générer par le correctif dans F:/DeploymentShare/tool).
+5. Retourner sur WDS pour ajouter l'image de démarrage.
 
 > La task sequence utilisée par les règles porte l'ID `W10-PRO` : elle doit être créée avec cet identifiant.
 
