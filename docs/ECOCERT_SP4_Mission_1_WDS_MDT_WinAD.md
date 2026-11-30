@@ -9,7 +9,7 @@
 | Serveur WDS / MDT | `172.16.52.3/24` |
 | Domaine | `local.ecocert2.fr` |
 | Serveur DHCP | `172.16.52.2` (d'après la capture PXE) |
-| Stockage du Deployment Share | TrueNAS (lecteur `F:`) |
+| Stockage du Deployment Share | Lecteur `F:` |
 
 **Versions requises pour que le tout fonctionne :**
 
