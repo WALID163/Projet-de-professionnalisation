@@ -72,6 +72,8 @@ nav:
       - Situation 3 Cybersécurité:
         - BLOC 3 Situation 3 Cybersécurité: CUB-BLOC3-Cybersécurité-Situation3.md
         - BLOC 3 Situation 3 Cybersécurité recette: CUB-BLOC3-Recette-Situation3.md
+      - Situation 6 Cybersécurité:  
+        - BLOC 3 Situation 6 Cybersécurité: CUB-BLOC3-Situation6-Proxy_Web_HTTP_et_HTTPS.md
 
   - Millenuits:
     - Accueil : aproposMilleNuits.md
