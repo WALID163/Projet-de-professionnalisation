@@ -1,4 +1,4 @@
-# Bloc 3 - Cybersécurité DHCP
+# Bloc 2 - Situation 4 - DHCP Failover
 
 ## Modèle de recette de validation d'un prototype
 
