@@ -52,7 +52,7 @@ nav:
         - BLOC 2 Situation 4 AdminSys DHCP Failover Recette: CUB-BLOC2-Situation4-Recette.md
       - Situation 5 AdminSys:
         - BLOC 2 Situation 5 AdminSys Installation service Active Directory: CUB-BLOC2-Situation5-Installation-du-service-active-directory.md
-      -Situation 6 AdminSys:
+      - Situation 6 AdminSys:
         - BLOC 2 Situation 6 AdminSys Création des ressources dans Active Directory: CUB-BLOC2-Situation6-Création-des-ressources-dans-active-directory.md
         - BLOC 2 Situation 6 AdminSys Création des ressources dans Active Directory Recette: CUB-BLOC2-Situation6-Recette.md
       - Activité 1 ExploitServ:
