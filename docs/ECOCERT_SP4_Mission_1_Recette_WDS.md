@@ -9,13 +9,11 @@
 - [X] Réussite
 - [ ] Échec
 
-En cas d'échec, proposer une hypothèse expliquant le dysfonctionnement.
+Pour comfirmer :
 
-................................................................................................................................................................
+Créer une vm avec rien et faire en sorte que celle-ci se lance sur le pxe au démarrage, la machine devrait recevoir une configuration IP et il sera donc possible 
 
-................................................................................................................................................................
-
-................................................................................................................................................................
+d'appuyer sur F12 afin de lancer le déploiement automatique.
 
 ---
 
@@ -24,13 +22,9 @@ En cas d'échec, proposer une hypothèse expliquant le dysfonctionnement.
 - [X] Réussite
 - [ ] Échec
 
-En cas d'échec, proposer une hypothèse expliquant le dysfonctionnement.
+Pour comfirmer :
 
-................................................................................................................................................................
-
-................................................................................................................................................................
-
-................................................................................................................................................................
+Une fois lancer, un écran noir s'affichera, et le téléchargement du fichier .wim commencera, fichier qui permet le déploiement.
 
 ---
 
@@ -39,13 +33,9 @@ En cas d'échec, proposer une hypothèse expliquant le dysfonctionnement.
 - [X] Réussite
 - [ ] Échec
 
-En cas d'échec, proposer une hypothèse expliquant le dysfonctionnement.
+Pour comfirmer :
 
-................................................................................................................................................................
-
-................................................................................................................................................................
-
-................................................................................................................................................................
+Simplement surveiller l'installation et vérifier que les paramètres sont bien les bons une fois terminer.
 
 ---
 
@@ -54,12 +44,8 @@ En cas d'échec, proposer une hypothèse expliquant le dysfonctionnement.
 - [X] Réussite
 - [ ] Échec
 
-En cas d'échec, proposer une hypothèse expliquant le dysfonctionnement.
+Pour comfirmer :
 
-................................................................................................................................................................
-
-................................................................................................................................................................
-
-................................................................................................................................................................
+Une fois terminer et sur le bureau, les applications devrait se télécharger silencieusement et les icones apparaitront.
 
 ---
